@@ -1,0 +1,16 @@
+{
+  "bind_host": "127.0.0.1",
+  "log_dir": ".work/logs",
+  "http": { "enabled": true, "port": 18080 },
+  "https": { "enabled": false, "port": 8443, "tls_cert": ".work/tls/server.crt", "tls_key": ".work/tls/server.key", "generate_dev_cert": false },
+  "tcp": { "enabled": true, "port": 7853, "heartbeat_interval_seconds": 30 },
+  "websocket": { "enabled": true, "port": 8443, "tls": false, "heartbeat_interval_seconds": 30 },
+  "udp": { "enabled": false, "port": 7854 },
+  "routes": {
+    "/char": { "status": 200, "content_type": "application/json", "body": "{\"service\":\"char-stub\",\"ok\":true}" },
+    "/json": { "status": 200, "content_type": "application/json", "body": "{\"ok\":true}" },
+    "/public/resolve/nicks": { "status": 200, "content_type": "application/json", "body": "{\"items\":[]}" },
+    "/dldata.info": { "status": 200, "content_type": "application/octet-stream", "body_base64": "" },
+    "*": { "status": 404, "content_type": "application/json", "body": "{\"error\":\"route not found\"}" }
+  }
+}

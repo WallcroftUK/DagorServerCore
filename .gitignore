@@ -1,0 +1,27 @@
+# Build outputs
+/build/
+/out/
+[Bb]in/
+[Oo]bj/
+
+# IDE and editor files
+.vs/
+.idea/
+.vscode/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+*.swp
+*.swo
+*~
+__pycache__/
+*.py[cod]
+
+# Packet captures and memory dumps
+*.pcap
+*.pcapng
+*.dmp
+
+# Local analysis workspace (never commit its contents)
+.work/
